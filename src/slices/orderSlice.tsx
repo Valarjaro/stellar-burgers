@@ -11,7 +11,7 @@ type TOrderState = {
   selectedOrder: TOrder | null; // данные для страницы отдельного заказа
 };
 
-const initialState: TOrderState = {
+export const initialState: TOrderState = {
   data: [],
   orderModal: null,
   orderRequest: false,

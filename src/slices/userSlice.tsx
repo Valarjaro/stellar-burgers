@@ -64,14 +64,16 @@ type TUserState = {
   data: TUser | null;
   isLoading: boolean; // более универсальное имя
   error: string | null; // для хранения текста ошибки
+  loginUserRequest: boolean;
 };
 
-const initialState: TUserState = {
+export const initialState: TUserState = {
   isAuthChecked: false,
   isAuthenticated: false,
   data: null,
   isLoading: false,
-  error: null
+  error: null,
+  loginUserRequest: false
 };
 
 export const userSlice = createSlice({

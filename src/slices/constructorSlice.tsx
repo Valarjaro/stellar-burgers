@@ -8,7 +8,7 @@ type TConstructorState = {
 };
 
 // начальное состояние пустое
-const initialState: TConstructorState = {
+export const initialState: TConstructorState = {
   bun: null,
   ingredients: []
 };
