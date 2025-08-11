@@ -19,7 +19,7 @@ type TIngredientsState = {
 };
 
 // начальное состояние. о умолчанию всё пустое, ошибок и загрузки нет
-const initialState: TIngredientsState = {
+export const initialState: TIngredientsState = {
   items: [],
   buns: [],
   mains: [],

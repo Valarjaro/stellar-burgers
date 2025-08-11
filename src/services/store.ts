@@ -14,7 +14,7 @@ import { orderReducer } from '../slices/orderSlice';
 import { userReducer } from '../slices/userSlice';
 
 // корневой редюсер
-const rootReducer = combineReducers({
+export const rootReducer = combineReducers({
   ingredientsSlice: ingredientsReducer,
   constructorSlice: constructorReducer,
   userSlice: userReducer,
@@ -27,7 +27,7 @@ const store = configureStore({
   devTools: process.env.NODE_ENV !== 'production'
 });
 
-export type RootState = ReturnType<typeof rootReducer>;
+export type RootState = ReturnType<typeof store.getState>;
 
 export type AppDispatch = typeof store.dispatch;
 
